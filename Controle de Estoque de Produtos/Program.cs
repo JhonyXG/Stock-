@@ -95,10 +95,11 @@
                 foreach (var produto in produtos)
                 {
                     Console.WriteLine($"Temos: {produto.Key} a quantia de: {string.Join(", ", produto.Value)} de unidades");
-                    Thread.Sleep(2000);
-                    Console.Clear();
-                     ExibirMenu();
                 }
+                Console.WriteLine("\npressione qualquer tecla para voltar ao menu");
+                Console.ReadKey();
+                Console.Clear();
+                ExibirMenu();
             }
 
 

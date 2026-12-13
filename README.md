@@ -8,9 +8,9 @@ Este é um projeto simples de **Controle de Estoque** desenvolvido em **C#**, co
 
 - ✅ Adicionar novos produtos ao estoque  
 - 📋 Listar produtos cadastrados  
-- 📦 Controlar a quantidade de cada item  
-- ❌ Remover produtos do estoque  
-- ✏️ Atualizar informações dos produtos  
+- 📦 Guardar a quantidade de cada produto  
+
+Os dados ficam só na memória: ao fechar o programa, o estoque recomeça vazio.
 
 ---
 
@@ -37,4 +37,10 @@ Este projeto foi criado com fins **didáticos** para praticar os conceitos de pr
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
+   git clone https://github.com/JhonyXG/Stock-.git
+   ```
+2. Entre na pasta e rode (precisa do .NET 9):
+   ```bash
+   cd "Stock-/Controle de Estoque de Produtos"
+   dotnet run
+   ```
